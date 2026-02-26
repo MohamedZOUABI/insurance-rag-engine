@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+llama-index
+qdrant-client
+numpy<2.0.0
+sentence-transformers
+ollama
+pymupdf
+torch>=2.0.0
+python-multipart
+fastembed
